@@ -1,0 +1,140 @@
+@font-face {
+    font-family: sf-pro-regular;
+    src: url(fonts/sf-pro-regular-Display-Regular.otf);
+}
+@font-face {
+    font-family: sf-pro-light;
+    src: url(fonts/SF-Pro-Display-Light.otf);
+}
+@font-face {
+    font-family: sf-pro-thin;
+    src: url(fonts/SF-Pro-Display-Thin.otf);
+}
+:root{
+    /* var tipografia */
+    --span-font-regular: "sf-pro-regular", sans-serif;
+    --span-font-light: "sf-pro-light", sans-serif;
+    --span-font-thin: "sf-pro-thin", sans-serif;
+    --span-font-size-label: 22px;
+    --span-font-size-score: 60px;
+
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 435px auto;
+    padding: 10px;
+}
+.div-combate{
+    display: grid;
+    grid-template-columns: 1fr;
+    place-items: center;
+}
+.score-victoria-derrotas{
+    width: 300px;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.score{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.span-victoria-derrotas{
+    font-size: var(--span-font-size-score);
+    font-family: var(--span-font-thin);
+}
+.p-score{
+    font-family: var(--span-font-regular);
+}
+.card-elecion-enemigo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.div-eleccion{
+    padding: 20px 100px;
+    display: grid;
+    grid-column: 1fr;
+    place-items: center;
+}
+.card-opciones{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 30px;
+    place-items: center;
+}
+.input-radio{
+    display: none;
+}
+.nombre-eleccion{
+    font-family: var(--span-font-light);
+    font-size: var(--span-font-size-label);
+}
+.card-eleccion{
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+.card-eleccion:hover{
+    background-color: #121212;
+    color: white;
+}
+.card-seleccionada {
+    background-color: #121212;
+    color: white;
+}
+.img-card-eleccion{
+    width: 100px;
+    height: 100px;
+}
+.img-card-eleccion-enemigo{
+    width: 250px;
+    height: 250px;
+}
+
+.card-eleccion:hover{
+    transform: scale(1.05);
+}
+.nombre-eleccion{
+    font-size: 18px;
+    font-weight: bold;
+}
+.card-eleccion input[type="radio"]{
+    margin-top: 10px;
+}
+.btn{
+    width: 130px;
+    height: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 30px;
+    background: #121212;
+    color: white;
+}
+.btn:hover{
+    border: 1px solid #121212;
+    background-color: white;
+    color: #121212;
+}
+.btn-final{
+    border: 1px solid #121212;
+    background-color: white;
+    color: #121212;
+    cursor: default;
+}
